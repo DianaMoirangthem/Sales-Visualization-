@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Product,Category,Region,Customer_Segment,Sales_Channel,Quantity,Unit_Price_INR,Discount_Pct,Revenue_INR,Cost_INR,Profit_INR,Payment_Method
+ORD-1021,2025-01-04,Pen Set,Stationery,South,Corporate,Online,8,235.61,0.1,1696.39,565.46,1130.93,Debit Card
+ORD-1054,2025-01-05,Headphones,Accessories,East,Corporate,Online,3,2420.77,0.15,6172.96,3994.27,2178.69,Net Banking
+ORD-1080,2025-01-10,Office Chair,Furniture,North,Corporate,In-store,5,8198.11,0.1,36891.5,25414.14,11477.36,Debit Card
+ORD-1088,2025-01-11,Mobile,Electronics,Central,Consumer,Online,4,21465.07,0.15,72981.24,65253.81,7727.43,Credit Card
+ORD-1113,2025-01-13,Laptop,Electronics,Central,Small Business,Online,7,55178.02,0.05,366933.83,301271.99,65661.84,Debit Card
+ORD-1045,2025-01-13,Notebook,Stationery,Central,Corporate,Online,2,123.74,0.15,210.36,86.62,123.74,Debit Card
+ORD-1066,2025-01-14,Office Chair,Furniture,East,Corporate,Online,3,8774.72,0.1,23691.74,16320.98,7370.76,Cash
+ORD-1084,2025-01-15,Keyboard,Accessories,Central,Consumer,Online,3,1478.78,0.15,3770.89,2218.17,1552.72,Cash
+ORD-1018,2025-01-16,Mobile,Electronics,East,Corporate,Online,2,20840.49,0.15,35428.83,31677.54,3751.29,Debit Card
+ORD-1086,2025-01-18,Notebook,Stationery,Central,Consumer,Online,1,124.6,0.15,105.91,43.61,62.3,Debit Card
+ORD-1111,2025-01-19,Laptop,Electronics,Central,Corporate,Online,5,52635.27,0.15,223699.9,205277.55,18422.35,Credit Card
+ORD-1020,2025-01-31,Office Chair,Furniture,East,Consumer,Online,5,8183.09,0.05,38869.68,25367.58,13502.1,UPI
+ORD-1051,2025-02-01,Mobile,Electronics,North,Corporate,In-store,8,21781.42,0.05,165538.79,132431.03,33107.76,Cash
+ORD-1003,2025-02-03,Mobile,Electronics,South,Corporate,Online,5,20464.64,0.15,86974.72,77765.63,9209.09,Net Banking
+ORD-1062,2025-02-03,Notebook,Stationery,West,Small Business,Online,3,121.39,0.0,364.17,127.46,236.71,Debit Card
+ORD-1002,2025-02-04,Mobile,Electronics,East,Corporate,In-store,7,21545.21,0.15,128194.0,114620.52,13573.48,Credit Card
+ORD-1114,2025-02-04,Mobile,Electronics,Central,Small Business,In-store,3,20868.12,0.0,62604.36,47579.31,15025.05,UPI
+ORD-1017,2025-02-04,Office Chair,Furniture,West,Consumer,Online,6,7934.84,0.05,45228.59,29517.6,15710.99,UPI
+ORD-1048,2025-02-04,Office Chair,Furniture,East,Corporate,Online,4,8530.78,0.15,29004.65,21156.33,7848.32,Debit Card
+ORD-1098,2025-02-07,Headphones,Accessories,East,Consumer,Online,3,2425.03,0.0,7275.09,4001.3,3273.79,UPI
+ORD-1040,2025-02-07,Laptop,Electronics,Central,Small Business,In-store,7,58543.35,0.2,327842.76,319646.69,8196.07,Debit Card
+ORD-1032,2025-02-08,Office Chair,Furniture,Central,Corporate,Online,2,8913.93,0.05,16936.47,11053.27,5883.2,UPI
+ORD-1022,2025-02-09,Notebook,Stationery,West,Consumer,Online,8,112.47,0.15,764.8,314.92,449.88,Credit Card
+ORD-1059,2025-02-11,Mobile,Electronics,East,Small Business,Online,1,22015.95,0.1,19814.35,16732.12,3082.23,Debit Card
+ORD-1053,2025-02-14,Office Chair,Furniture,East,Consumer,In-store,1,8620.03,0.1,7758.03,5344.42,2413.61,UPI
+ORD-1110,2025-02-16,Office Chair,Furniture,South,Consumer,In-store,2,7888.71,0.1,14199.68,9782.0,4417.68,Cash
+ORD-1046,2025-02-18,Laptop,Electronics,Central,Small Business,Online,5,51809.19,0.2,207236.76,202055.84,5180.92,Cash
+ORD-1074,2025-02-21,Notebook,Stationery,East,Consumer,In-store,1,119.41,0.0,119.41,41.79,77.62,UPI
+ORD-1008,2025-02-21,Desk,Furniture,West,Corporate,Online,4,12539.0,0.05,47648.2,32099.84,15548.36,UPI
+ORD-1019,2025-02-25,Laptop,Electronics,North,Consumer,Online,8,54844.27,0.15,372941.04,342228.24,30712.8,Net Banking
+ORD-1075,2025-03-12,Mobile,Electronics,West,Consumer,Online,3,21965.5,0.1,59306.85,50081.34,9225.51,Cash
+ORD-1067,2025-03-13,Keyboard,Accessories,Central,Corporate,In-store,4,1530.24,0.05,5814.91,3060.48,2754.43,Net Banking
+ORD-1037,2025-03-13,Laptop,Electronics,East,Consumer,Online,2,51069.76,0.1,91925.57,79668.83,12256.74,Credit Card
+ORD-1061,2025-03-21,Laptop,Electronics,South,Consumer,In-store,8,56844.29,0.0,454754.32,354708.37,100045.95,Credit Card
+ORD-1025,2025-03-23,Pen Set,Stationery,North,Corporate,Online,8,250.75,0.05,1905.7,601.8,1303.9,UPI
+ORD-1101,2025-03-25,Tablet,Electronics,Central,Consumer,Online,3,17258.35,0.05,49186.3,38831.29,10355.01,Net Banking
+ORD-1105,2025-04-01,Tablet,Electronics,Central,Consumer,In-store,8,17868.84,0.1,128655.65,107213.04,21442.61,UPI
+ORD-1033,2025-04-02,Pen Set,Stationery,West,Small Business,Online,7,239.31,0.1,1507.65,502.55,1005.1,Credit Card
+ORD-1095,2025-04-02,Office Chair,Furniture,Central,Small Business,In-store,7,8886.0,0.05,59091.9,38565.24,20526.66,Cash
+ORD-1112,2025-04-03,Desk,Furniture,West,Small Business,Online,5,12128.52,0.15,51546.21,38811.26,12734.95,Credit Card
+ORD-1063,2025-04-04,Desk,Furniture,East,Consumer,Online,6,12845.94,0.0,77075.64,49328.41,27747.23,UPI
+ORD-1039,2025-04-14,Headphones,Accessories,Central,Small Business,Online,1,2449.45,0.1,2204.51,1347.2,857.31,Net Banking
+ORD-1014,2025-04-21,Mobile,Electronics,Central,Consumer,In-store,3,23438.2,0.1,63283.14,53439.1,9844.04,Cash
+ORD-1023,2025-04-24,Headphones,Accessories,South,Consumer,Online,7,2623.3,0.05,17444.94,10099.71,7345.23,UPI
+ORD-1028,2025-04-24,Mobile,Electronics,North,Corporate,Online,8,21048.39,0.0,168387.12,127974.21,40412.91,Credit Card
+ORD-1072,2025-04-24,Desk,Furniture,North,Consumer,Online,3,11441.39,0.1,30891.75,21967.47,8924.28,Cash
+ORD-1070,2025-05-02,Laptop,Electronics,Central,Consumer,Online,4,58137.62,0.05,220922.96,181389.37,39533.59,UPI
+ORD-1090,2025-05-05,Tablet,Electronics,East,Small Business,In-store,7,16954.05,0.1,106810.51,89008.76,17801.75,Debit Card
+ORD-1093,2025-05-07,Tablet,Electronics,Central,Consumer,In-store,8,17237.08,0.05,131001.81,103422.48,27579.33,Debit Card
+ORD-1119,2025-05-13,Headphones,Accessories,South,Consumer,In-store,4,2352.44,0.0,9409.76,5175.37,4234.39,UPI
+ORD-1092,2025-05-14,Headphones,Accessories,West,Small Business,In-store,8,2437.32,0.05,18523.63,10724.21,7799.42,Credit Card
+ORD-1005,2025-05-14,Notebook,Stationery,North,Consumer,Online,8,116.66,0.05,886.62,326.65,559.97,Credit Card
+ORD-1027,2025-05-15,Mobile,Electronics,South,Corporate,In-store,5,23318.46,0.0,116592.3,88610.15,27982.15,Credit Card
+ORD-1107,2025-05-20,Headphones,Accessories,Central,Corporate,Online,1,2366.2,0.1,2129.58,1301.41,828.17,Net Banking
+ORD-1079,2025-05-23,Office Chair,Furniture,South,Small Business,Online,2,8280.84,0.0,16561.68,10268.24,6293.44,UPI
+ORD-1100,2025-06-02,Laptop,Electronics,East,Consumer,In-store,1,54907.62,0.05,52162.24,42827.94,9334.3,Cash
+ORD-1043,2025-06-08,Tablet,Electronics,West,Small Business,Online,4,18534.94,0.05,70432.77,55604.82,14827.95,UPI
+ORD-1087,2025-06-11,Pen Set,Stationery,East,Consumer,In-store,1,250.59,0.1,225.53,75.18,150.35,Debit Card
+ORD-1085,2025-06-12,Monitor,Electronics,Central,Consumer,In-store,7,12962.81,0.05,86202.69,65332.56,20870.13,Debit Card
+ORD-1099,2025-06-13,Desk,Furniture,South,Consumer,Online,2,11619.98,0.05,22077.96,14873.57,7204.39,Net Banking
+ORD-1117,2025-06-16,Notebook,Stationery,Central,Small Business,Online,1,129.2,0.05,122.74,45.22,77.52,UPI
+ORD-1006,2025-06-21,Mobile,Electronics,West,Corporate,Online,5,21778.77,0.15,92559.77,82759.33,9800.44,Cash
+ORD-1096,2025-06-23,Pen Set,Stationery,West,Consumer,In-store,3,237.41,0.1,641.01,213.67,427.34,Net Banking
+ORD-1091,2025-06-30,Headphones,Accessories,North,Consumer,Online,8,2498.77,0.0,19990.16,10994.59,8995.57,UPI
+ORD-1076,2025-06-30,Office Chair,Furniture,West,Consumer,Online,5,8731.48,0.15,37108.79,27067.59,10041.2,Credit Card
+ORD-1013,2025-07-01,Mobile,Electronics,South,Corporate,Online,6,21810.47,0.05,124319.68,99455.74,24863.94,UPI
+ORD-1031,2025-07-02,Monitor,Electronics,Central,Consumer,Online,1,14123.64,0.1,12711.28,10169.02,2542.26,Net Banking
+ORD-1071,2025-07-03,Headphones,Accessories,East,Corporate,In-store,8,2698.19,0.15,18347.69,11872.04,6475.65,Credit Card
+ORD-1064,2025-07-05,Mobile,Electronics,South,Corporate,In-store,8,21312.56,0.05,161975.46,129580.36,32395.1,Credit Card
+ORD-1068,2025-07-07,Keyboard,Accessories,East,Small Business,Online,6,1571.97,0.05,8960.23,4715.91,4244.32,UPI
+ORD-1116,2025-07-08,Office Chair,Furniture,North,Corporate,Online,4,9049.4,0.15,30767.96,22442.51,8325.45,UPI
+ORD-1089,2025-07-20,Tablet,Electronics,West,Corporate,In-store,8,17100.27,0.0,136802.16,102601.62,34200.54,Net Banking
+ORD-1036,2025-08-05,Mobile,Electronics,Central,Consumer,Online,8,20822.67,0.05,158252.29,126601.83,31650.46,UPI
+ORD-1034,2025-08-10,Headphones,Accessories,East,Consumer,Online,8,2560.77,0.15,17413.24,11267.39,6145.85,UPI
+ORD-1058,2025-08-10,Laptop,Electronics,Central,Corporate,In-store,6,58764.6,0.15,299699.46,275018.33,24681.13,UPI
+ORD-1104,2025-08-15,Pen Set,Stationery,North,Consumer,In-store,4,264.13,0.1,950.87,316.96,633.91,Net Banking
+ORD-1060,2025-08-18,Mobile,Electronics,South,Corporate,Online,1,22738.86,0.2,18191.09,17281.53,909.56,Debit Card
+ORD-1004,2025-08-19,Pen Set,Stationery,West,Consumer,Online,6,237.79,0.05,1355.4,428.02,927.38,Debit Card
+ORD-1010,2025-08-20,Laptop,Electronics,East,Small Business,Online,3,52488.35,0.05,149591.8,122822.74,26769.06,UPI
+ORD-1001,2025-08-27,Notebook,Stationery,South,Small Business,In-store,4,126.89,0.1,456.8,177.65,279.15,Cash
+ORD-1009,2025-08-27,Desk,Furniture,East,Corporate,Online,4,12125.25,0.15,41225.85,31040.64,10185.21,UPI
+ORD-1050,2025-08-29,Headphones,Accessories,Central,Consumer,Online,6,2605.01,0.05,14848.56,8596.53,6252.03,UPI
+ORD-1038,2025-09-06,Pen Set,Stationery,Central,Consumer,Online,7,231.74,0.0,1622.18,486.65,1135.53,Debit Card
+ORD-1102,2025-09-07,Laptop,Electronics,East,Consumer,Online,4,56861.71,0.0,227446.84,177408.54,50038.3,Net Banking
+ORD-1055,2025-09-07,Pen Set,Stationery,West,Corporate,In-store,3,263.48,0.0,790.44,237.13,553.31,UPI
+ORD-1120,2025-09-07,Laptop,Electronics,West,Consumer,Online,4,58353.12,0.05,221741.86,182061.73,39680.13,Credit Card
+ORD-1108,2025-09-16,Office Chair,Furniture,North,Consumer,Online,2,8015.46,0.1,14427.83,9939.17,4488.66,Net Banking
+ORD-1030,2025-09-19,Monitor,Electronics,South,Corporate,In-store,1,13554.13,0.05,12876.42,9758.97,3117.45,UPI
+ORD-1118,2025-09-20,Office Chair,Furniture,East,Small Business,Online,5,8376.43,0.1,37693.94,25966.93,11727.01,UPI
+ORD-1052,2025-09-24,Keyboard,Accessories,South,Small Business,Online,2,1616.79,0.1,2910.22,1616.79,1293.43,Net Banking
+ORD-1041,2025-09-27,Notebook,Stationery,Central,Consumer,Online,2,120.69,0.1,217.24,84.48,132.76,Debit Card
+ORD-1029,2025-10-07,Desk,Furniture,North,Corporate,Online,5,11423.57,0.15,48550.17,36555.42,11994.75,UPI
+ORD-1026,2025-10-09,Notebook,Stationery,South,Consumer,In-store,4,128.39,0.0,513.56,179.75,333.81,UPI
+ORD-1012,2025-10-14,Mobile,Electronics,North,Consumer,Online,3,20556.97,0.1,55503.82,46869.89,8633.93,Credit Card
+ORD-1015,2025-10-15,Notebook,Stationery,East,Consumer,Online,4,115.63,0.0,462.52,161.88,300.64,UPI
+ORD-1065,2025-11-03,Headphones,Accessories,Central,Consumer,Online,2,2535.32,0.05,4817.11,2788.85,2028.26,UPI
+ORD-1035,2025-11-03,Notebook,Stationery,East,Consumer,In-store,7,112.42,0.0,786.94,275.43,511.51,UPI
+ORD-1007,2025-11-04,Notebook,Stationery,West,Consumer,Online,4,115.94,0.1,417.38,162.32,255.06,Cash
+ORD-1049,2025-11-05,Monitor,Electronics,East,Consumer,In-store,1,13142.31,0.0,13142.31,9462.46,3679.85,Debit Card
+ORD-1078,2025-11-07,Pen Set,Stationery,South,Consumer,Online,4,249.95,0.1,899.82,299.94,599.88,Net Banking
+ORD-1042,2025-11-10,Tablet,Electronics,North,Consumer,Online,1,17936.29,0.05,17039.48,13452.22,3587.26,Credit Card
+ORD-1069,2025-11-14,Laptop,Electronics,East,Consumer,Online,7,51089.0,0.05,339741.85,278945.94,60795.91,Debit Card
+ORD-1115,2025-11-18,Keyboard,Accessories,East,Corporate,In-store,6,1590.81,0.05,9067.62,4772.43,4295.19,Cash
+ORD-1016,2025-11-26,Office Chair,Furniture,North,Corporate,Online,5,8985.0,0.15,38186.25,27853.5,10332.75,Debit Card
+ORD-1094,2025-11-28,Desk,Furniture,South,Consumer,In-store,1,11503.43,0.05,10928.26,7362.2,3566.06,UPI
+ORD-1057,2025-11-28,Desk,Furniture,Central,Small Business,Online,1,11050.43,0.0,11050.43,7072.28,3978.15,Cash
+ORD-1011,2025-12-01,Tablet,Electronics,East,Corporate,Online,3,18466.32,0.1,49859.06,41549.22,8309.84,Cash
+ORD-1109,2025-12-04,Laptop,Electronics,South,Small Business,In-store,1,59339.14,0.1,53405.23,46284.53,7120.7,Credit Card
+ORD-1047,2025-12-06,Notebook,Stationery,North,Corporate,Online,8,115.26,0.1,829.87,322.73,507.14,Credit Card
+ORD-1077,2025-12-06,Headphones,Accessories,West,Consumer,In-store,7,2493.03,0.15,14833.53,9598.17,5235.36,Debit Card
+ORD-1103,2025-12-07,Laptop,Electronics,West,Consumer,Online,2,50875.29,0.0,101750.58,79365.45,22385.13,Debit Card
+ORD-1097,2025-12-08,Keyboard,Accessories,West,Consumer,Online,4,1388.6,0.2,4443.52,2777.2,1666.32,UPI
+ORD-1044,2025-12-13,Keyboard,Accessories,Central,Consumer,In-store,8,1536.62,0.15,10449.02,6146.48,4302.54,UPI
+ORD-1024,2025-12-14,Monitor,Electronics,North,Small Business,In-store,2,12980.6,0.05,24663.14,18692.06,5971.08,Debit Card
+ORD-1073,2025-12-16,Monitor,Electronics,West,Consumer,Online,5,14759.52,0.2,59038.08,53134.27,5903.81,UPI
+ORD-1082,2025-12-18,Notebook,Stationery,East,Small Business,In-store,7,121.02,0.1,762.43,296.5,465.93,UPI
+ORD-1083,2025-12-21,Notebook,Stationery,South,Corporate,Online,6,117.05,0.0,702.3,245.8,456.5,Net Banking
+ORD-1106,2025-12-26,Notebook,Stationery,West,Consumer,Online,1,114.55,0.05,108.82,40.09,68.73,UPI
+ORD-1081,2025-12-26,Keyboard,Accessories,South,Corporate,In-store,7,1596.8,0.1,10059.84,5588.8,4471.04,UPI
+ORD-1056,2025-12-31,Pen Set,Stationery,North,Corporate,Online,7,239.63,0.0,1677.41,503.22,1174.19,Net Banking
