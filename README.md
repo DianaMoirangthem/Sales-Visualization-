@@ -31,17 +31,17 @@ Profit = Revenue − Cost.
 6. View the charts in the `charts` folder and review the KPI output in the terminal.
 
 
-
-
-
-
 <img width="3000" height="1800" alt="01_revenue_by_product" src="https://github.com/user-attachments/assets/754ac78f-6c41-41c2-90ee-1b90fdccb6ba" />
 
+<img width="3300" height="1500" alt="02_monthly_revenue" src="https://github.com/user-attachments/assets/b4f8f3e5-609c-40bd-bb36-5c01825860fd" />
 
+<img width="2400" height="1500" alt="03_revenue_by_region" src="https://github.com/user-attachments/assets/1cbfd490-65de-4b92-a7b9-21620cca9c3f" />
 
+<img width="2700" height="1500" alt="04_profit_by_category" src="https://github.com/user-attachments/assets/c912fa68-96cf-494b-b63a-eaf4317da180" />
 
+<img width="2400" height="1500" alt="05_discount_vs_revenue" src="https://github.com/user-attachments/assets/6b316902-1e04-4ef2-b759-e5cbf1d85f36" />
 
-
+<img width="2700" height="1800" alt="06_correlation_heatmap" src="https://github.com/user-attachments/assets/37858ce9-d48e-4d66-a7ba-f788378c484f" />
 
 
 ## Suggested interpretation
