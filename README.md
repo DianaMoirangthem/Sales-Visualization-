@@ -30,6 +30,20 @@ Profit = Revenue − Cost.
 5. Run: `python sales_analysis.py`
 6. View the charts in the `charts` folder and review the KPI output in the terminal.
 
+
+
+
+
+
+<img width="3000" height="1800" alt="01_revenue_by_product" src="https://github.com/user-attachments/assets/754ac78f-6c41-41c2-90ee-1b90fdccb6ba" />
+
+
+
+
+
+
+
+
 ## Suggested interpretation
 Compare product and regional revenue, inspect monthly trends, compare profit by category,
 and use the scatter plot and correlation heatmap to explore relationships. Do not assume
