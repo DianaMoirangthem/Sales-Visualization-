@@ -1,7 +1,7 @@
 # Sales Performance Analysis - Data Visualization Project
 
 
-local Dashboard link : http://localhost:8502
+Local Dashboard link : http://localhost:8502
 
 
 ## Project overview
