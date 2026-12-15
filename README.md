@@ -1,7 +1,7 @@
 # Sales Performance Analysis - Data Visualization Project
 
 
-Local Dashboard link : (https://wnf5b5jjkthyvjaasnxghf.streamlit.app/)
+Online Dashboard link : (https://wnf5b5jjkthyvjaasnxghf.streamlit.app/)
 
 
 ## Project overview
